@@ -1,0 +1,35 @@
+{
+  "version": "4.1.0",
+  "accuracy": 0.988125,
+  "weighted_f1": 0.9881225995834135,
+  "macro_f1": 0.9881225995834134,
+  "auc_roc_weighted_ovr": 0.9998468749999999,
+  "features": [
+    "water_level_m",
+    "rainfall_mm",
+    "hours_rain",
+    "tide_level",
+    "historical_score",
+    "water_level_trend",
+    "rain_6h",
+    "soil_saturation",
+    "month",
+    "year_index",
+    "month_sin",
+    "month_cos",
+    "seasonal_risk_score",
+    "rain_x_tide",
+    "water_x_saturation",
+    "rain_x_season",
+    "trend_x_rain6h",
+    "cumulative_stress"
+  ],
+  "labels": [
+    "critical",
+    "high",
+    "low",
+    "medium"
+  ],
+  "algorithm": "Stacking: RF+ET+GB+LightGBM+XGBoost -> LogisticRegression",
+  "dataset": "flood_danang_clean_balanced.csv (8000 rows, balanced 2000/class)"
+}

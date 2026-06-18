@@ -1,0 +1,15 @@
+# Runtime dependencies pinned for macOS system Python 3.9.
+# Homebrew Python on this machine currently has a broken pyexpat linkage, so
+# the local demo venv uses /usr/bin/python3.
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+python-dotenv==1.0.1
+requests==2.32.3
+joblib==1.4.2
+networkx==3.2.1
+numpy==2.0.2
+scikit-learn==1.6.0
+
+# ML Training dependencies
+xgboost>=2.0.0
